@@ -1,77 +1,60 @@
 # Privacy Policy
 
-**Last updated: November 14, 2026**
+**Last updated: 22 December 2026**
 
-Astrovastu ("we", "us", or "our") built the **Dashanan Sutra** mobile application as a free app. This SERVICE is provided by Astrovastu at no cost and is intended for use as is. This Privacy Policy explains what information the app collects, how it is used, and the choices you have.
+This policy explains what information the **Dashanan Sutra** app and website (the "Service"), operated by **Disha Jyotish** ("we", "us"), collect, why, and the choices you have. By using the Service you agree to this policy.
 
-If you choose to use our Service, then you agree to the collection and use of information in relation with this policy. The Personal Information that we collect is used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.
+The same policy is published at https://dashanansutra-app.web.app/privacy.
 
-## Information We Collect
+## 1. Information we collect
 
-### 1. Account information
-When you create an account or sign in, we collect your **name** and **email address**. Accounts are handled by Google Firebase Authentication. If you sign in with Google, we receive the name and email address associated with your Google account.
+- **Account:** your name and email address (and, if you sign in with Google, the name and email of that Google account). Sign-in is handled by Google Firebase Authentication; we never see your password.
+- **Birth details:** the name, date, time and place of birth you enter for each person on your plan. These are stored on our servers so your predictions work on every device you sign in to, and so plan limits (1 person or up to 4 people) can be applied.
+- **Device identifier:** a technical identifier of your phone, used only to stop the free month or a referral code being used more than once on the same phone.
+- **Contact preferences (optional):** phone number and preferred channels (e.g. WhatsApp/Telegram), only if you choose to give them. You can change these at any time in Settings.
+- **Telegram (optional):** if you connect our Telegram bot, your Telegram chat ID and display name, used only to send you the reminders you chose. While Telegram is connected, the text and time of your upcoming reminders are kept on our servers so they can be sent; they are removed once sent or no longer needed. Tap Disconnect in Settings or send /stop to the bot to stop them.
+- **Reminders on your phone:** app reminders are scheduled on your phone itself. The app may ask for Android's "Alarms & reminders" permission so they arrive on time; you can turn it off in your phone's settings.
+- **Purchases:** your subscription status (plan, start and expiry dates) from Google Play via RevenueCat. We never see your card, UPI or bank details for app subscriptions.
+- **Referrals:** if you sign up with a referral code, we record which agent referred you and whether you bought a paid plan, so the agent's commission can be calculated.
+- **Agents only:** first name, last name, email, occupation, the UPI transaction reference (UTR) of your registration-fee payment, and the UPI ID or bank account you add to receive payouts.
 
-### 2. Contact information for notifications (optional)
-To keep you updated about predictions and guidance, the app may ask you — **optionally** — for:
+## 2. How we use it
 
-- Your **email address** (same as your account email),
-- Your **phone number** in international format (e.g. +919876543210), and
-- Your preferred **notification channels** (WhatsApp and/or Telegram).
+- To create your account and let you sign in;
+- To generate your predictions and charts;
+- To manage subscriptions, the free plan and plan limits;
+- To run the agent programme: track referrals, calculate commissions and send payouts;
+- To contact you only on channels you opted into;
+- To prevent fraud and abuse and keep the Service secure.
 
-Providing a phone number and choosing channels is completely optional. If you choose channels, we store your consent alongside them. **You will only receive messages on a channel after you have opted in, and you can change or withdraw your preferences at any time** in the app under *Settings → Notification Settings*. This information is stored securely in our Supabase database and is used solely to contact you about the Service through the channels you selected. We do not sell or share it with advertisers.
+We do not sell your personal information and we do not use it for advertising.
 
-> Note: WhatsApp/Telegram message delivery is not yet active. Until these channels go live, your stored preferences are used for no other purpose than to prepare for this feature.
+## 3. Service providers
 
-### 3. Prediction inputs
-Information you enter in the app to generate astrological predictions (such as birth details you provide for a reading) is used to produce your results. This information is not stored on our servers unless you explicitly choose to save it.
+We use these providers to run the Service. They process data on our behalf and under their own privacy policies:
 
-### 4. Purchase information
-Subscriptions are processed by **RevenueCat** and the **Google Play Store**. We receive anonymous subscription status (e.g. whether your "Premium" entitlement is active) linked to an anonymous app user ID. Payment card details are never visible to us — they are handled entirely by Google Play.
+- **Google Firebase** – sign-in and email delivery ([policy](https://firebase.google.com/support/privacy))
+- **Supabase** – database and server functions ([policy](https://supabase.com/privacy))
+- **RevenueCat** and **Google Play** – subscription billing ([RevenueCat](https://www.revenuecat.com/privacy), [Google](https://policies.google.com/privacy))
+- **Telegram** – delivery of reminders, only if you connect the bot ([policy](https://telegram.org/privacy))
+- **UPI apps / Google Pay for Business** – the agent registration fee is paid by UPI to our merchant account; agent payouts are sent by UPI or bank transfer
 
-### 5. Device and technical information
-Like most mobile apps, we may collect limited technical information (device identifiers, OS version, app version) to keep the Service working and to prevent fraudulent acts. We do not collect your precise location.
+## 4. Retention and deletion
 
-## Third-Party Services
+You can delete your account in the app under *Settings → Delete Account*, or on the [delete-account page](https://dashanansutra-app.web.app/delete-account). You can also email us at dashanansutra@gmail.com to delete your data. We delete or anonymise your personal data within 30 days, except records we must keep by law (for example payment, commission and payout records for tax and accounting), a phone identifier (without your name or contact details) that stops the free month being used twice on the same phone, and totals that can't identify you.
 
-The app uses the following third-party services, each governed by their own privacy policies:
+## 5. Security
 
-- **Google Firebase** (Authentication) — account creation and sign-in: https://firebase.google.com/support/privacy
-- **Supabase** (database hosting) — storage of the optional contact/notification-preference data described above: https://supabase.com/privacy
-- **RevenueCat** (subscription management) — https://www.revenuecat.com/privacy
-- **Google Play Services** — https://policies.google.com/privacy
+Data is sent over encrypted connections and stored with access controls. Screenshots and screen recording of the app are blocked. No system is 100% secure, but we work to protect your information.
 
-These providers process data on our behalf to operate the Service and are not permitted to use it for other purposes.
+## 6. Children
 
-## How We Use Information
+The Service is not meant for children under 13, and agents must be 18 or older. If you believe a child has given us personal data, contact us and we will delete it.
 
-We use the information we collect to:
+## 7. Changes
 
-- Create and manage your account and let you sign in;
-- Provide the astrological predictions and app features;
-- Send you updates and notifications **only** on the channels you explicitly opted into (when active);
-- Manage subscriptions and entitlements;
-- Improve the Service and prevent abuse or fraud.
+We may update this policy. The latest version is always on this page with its "Last updated" date.
 
-We do not use your personal information for advertising, and we do not sell it to anyone.
+## 8. Contact
 
-## Data Retention and Deletion
-
-You can delete your account at any time from the app under *Settings → Delete Account*. Deleting your account removes your Firebase authentication record. If you would also like your stored contact/notification-preference data erased from our database, contact us (see *Contact Us* below) and we will delete it promptly.
-
-## Security
-
-We value your trust in providing us your Personal Information, and we use commercially acceptable means of protecting it (including encrypted transport and database-level access controls). Remember that no method of transmission over the internet or electronic storage is 100% secure, and we cannot guarantee absolute security.
-
-## Children's Privacy
-
-This Service does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. If we discover that a child under 13 has provided us with personal information, we immediately delete it from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so we can take the necessary action.
-
-## Changes to This Privacy Policy
-
-We may update our Privacy Policy from time to time. You are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted on this page.
-
-## Contact Us
-
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us.
-
-**Email:** technicalt1234@gmail.com
+Disha Jyotish – dashanansutra@gmail.com
