@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: 22 December 2026**
+**Last updated: 23 December 2026**
 
 This policy explains what information the **Dashanan Sutra** app and website (the "Service"), operated by **Disha Jyotish** ("we", "us"), collect, why, and the choices you have. By using the Service you agree to this policy.
 
@@ -14,6 +14,7 @@ The same policy is published at https://dashanansutra-app.web.app/privacy.
 - **Contact preferences (optional):** phone number and preferred channels (e.g. WhatsApp/Telegram), only if you choose to give them. You can change these at any time in Settings.
 - **Telegram (optional):** if you connect our Telegram bot, your Telegram chat ID and display name, used only to send you the reminders you chose. While Telegram is connected, the text and time of your upcoming reminders are kept on our servers so they can be sent; they are removed once sent or no longer needed. Tap Disconnect in Settings or send /stop to the bot to stop them.
 - **Reminders on your phone:** app reminders are scheduled on your phone itself. The app may ask for Android's "Alarms & reminders" permission so they arrive on time; you can turn it off in your phone's settings.
+- **Crash reports:** if the app crashes or hits an error, a crash report is sent to Google Firebase Crashlytics: the error details, the app version, the phone model and Android version, and a random installation identifier. It contains no account, birth or contact details, and is used only to find and fix problems.
 - **Purchases:** your subscription status (plan, start and expiry dates) from Google Play via RevenueCat. We never see your card, UPI or bank details for app subscriptions.
 - **Referrals:** if you sign up with a referral code, we record which agent referred you and whether you bought a paid plan, so the agent's commission can be calculated.
 - **Agents only:** first name, last name, email, occupation, the UPI transaction reference (UTR) of your registration-fee payment, and the UPI ID or bank account you add to receive payouts.
@@ -33,7 +34,7 @@ We do not sell your personal information and we do not use it for advertising.
 
 We use these providers to run the Service. They process data on our behalf and under their own privacy policies:
 
-- **Google Firebase** – sign-in and email delivery ([policy](https://firebase.google.com/support/privacy))
+- **Google Firebase** – sign-in, email delivery and crash reports ([policy](https://firebase.google.com/support/privacy))
 - **Supabase** – database and server functions ([policy](https://supabase.com/privacy))
 - **RevenueCat** and **Google Play** – subscription billing ([RevenueCat](https://www.revenuecat.com/privacy), [Google](https://policies.google.com/privacy))
 - **Telegram** – delivery of reminders, only if you connect the bot ([policy](https://telegram.org/privacy))
