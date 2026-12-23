@@ -10,7 +10,7 @@ The same policy is published at https://dashanansutra-app.web.app/privacy.
 
 - **Account:** your name and email address (and, if you sign in with Google, the name and email of that Google account). Sign-in is handled by Google Firebase Authentication; we never see your password.
 - **Birth details:** the name, date, time and place of birth you enter for each person on your plan. These are stored on our servers so your predictions work on every device you sign in to, and so plan limits (1 person or up to 4 people) can be applied.
-- **Device identifier:** a technical identifier of your phone, used only to stop the free month or a referral code being used more than once on the same phone.
+- **Device identifier:** a technical identifier of your phone, used to stop the free month being used more than once on the same phone and to keep each phone's sign-ins and reminders separate.
 - **Contact preferences (optional):** phone number and preferred channels (e.g. WhatsApp/Telegram), only if you choose to give them. You can change these at any time in Settings.
 - **Telegram (optional):** if you connect our Telegram bot, your Telegram chat ID and display name, used only to send you the reminders you chose. While Telegram is connected, the text and time of your upcoming reminders are kept on our servers so they can be sent; they are removed once sent or no longer needed. Tap Disconnect in Settings or send /stop to the bot to stop them.
 - **Reminders on your phone:** app reminders are scheduled on your phone itself. The app may ask for Android's "Alarms & reminders" permission so they arrive on time; you can turn it off in your phone's settings.
