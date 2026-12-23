@@ -48,9 +48,9 @@ You can delete your account in the app under *Settings → Delete Account*, or o
 
 Data is sent over encrypted connections and stored with access controls. Screenshots and screen recording of the app are blocked. No system is 100% secure, but we work to protect your information.
 
-## 6. Children
+## 6. Age
 
-The Service is not meant for children under 13, and agents must be 18 or older. If you believe a child has given us personal data, contact us and we will delete it.
+The Service is meant for adults aged 18 or older; agents must also be 18 or older. An adult account holder may enter the birth details of family members of any age (for example their children) on a Family plan. If you believe someone under 18 has created an account or given us personal data, contact us and we will delete it.
 
 ## 7. Changes
 
